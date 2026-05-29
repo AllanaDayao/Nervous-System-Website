@@ -1,0 +1,269 @@
+
+/*BASIC FORMATS*/
+body
+{
+    background-color:antiquewhite;
+    height:100%; /* so navigation bar is fully extends the screens width */
+    margin: 0;
+    font-family:'Times New Roman', Times, serif;
+}
+
+h1
+{
+    color:#0d0d0d;
+}
+
+section
+{
+    display: block;
+    align-items: center;
+}
+
+
+
+
+/*NAVIGATION BAR */
+
+.navButton /* style for the buttons themselves*/
+{
+    background-color: #0d0d0d;
+    border: none;
+    outline: none;
+    padding: 16px 40px;
+    width:100%;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-block;
+    float: left; /* buttons flow to left */
+    
+
+    /* text formats */
+    text-decoration: none;
+    text-align: center;
+    font-size: 22px;
+    color:antiquewhite;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    width: 25%;
+    
+  }
+  
+.navButton:hover /* hover selector to change style of button when cursor moves over it*/
+{
+    background-color: antiquewhite;
+    color:#0d0d0d;
+
+
+}
+
+
+.tab /*For tab that is inactive */
+{
+    display: none;
+    height: 100%;
+    color:#faebd7;
+    border-top: none;
+    padding: 16px 40px;
+}
+
+#empty
+{
+    display: block;
+    background-color: black;
+    color: black;
+    pointer-events: none;
+
+
+}
+
+
+
+/* SLIDESHOW - HOME TAB*/
+
+.slideshow
+{
+    padding-top: 10%;
+    justify-content: center; /* Centers horizontally */
+    align-items: center; /* Centers vertically */
+
+    position: relative;
+    margin: auto;
+}
+
+.slides
+{   
+    /* centering imgs*/
+    margin-left:auto;
+    margin-right:auto;
+    object-fit: cover;
+    object-position: center;
+
+    max-width: 60%;
+    height: auto;
+    
+    border: 15px solid;
+    border-color: white;
+
+    display: none;/* the javascript method will handle the display of imgs */
+
+}
+.slides:first-child
+{
+    display: block;
+}
+
+.bg-txt
+{
+    color:white;
+    font-weight: bold;
+    font-size: 50px;
+    border: 5px solid #f1f1f1;
+    position: absolute;
+    
+
+    /* centers the text */
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-left:auto;
+    margin-right:auto;
+    object-fit: cover;
+    object-position: center;
+
+    z-index: 1; /* stacks the text on top */
+    width: 300px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* intro texts */
+
+.intro
+{
+    display: block;
+    background-color: #fff7ed;
+    padding-left: 10%;
+    padding-right: 10%;
+    
+}
+
+.intro h1
+{
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.intro p
+{
+    font-size: 17px;
+    text-align: center;
+    color:#0d0d0d;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+
+
+
+
+/* CNS and PNS TABs */
+
+.instructions
+{
+    font-style: italic;
+    color: #6e6e6e;
+}
+
+.definition
+{
+    font-size: 18px;
+    color: black;
+}
+
+.dropdown /*Positions the dropdown container*/
+{
+    position: relative;
+    display: inline-block;
+}
+
+.drop-content /* holds the actual definition and is therefore hidden by default */
+{
+    display: none;
+    position: absolute;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+
+    min-width: 160px;
+
+}
+
+.dropbutt
+{
+    background-color:#faebd7;
+    padding:18px;
+    font-size: 20px;
+    border:none;
+    cursor:pointer;
+}
+
+
+#CNS 
+{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff7ed; /* Makes the scene visible if the renderer isn't fully covering it */
+    height: 100%; /* Ensures the CNS tab takes full height */
+    color:#fff7ed;
+
+    
+}
+
+#CNS h1
+{
+    color:black;
+
+}
+
+#CNSscene 
+{
+    width: auto;
+    height: 70%;
+    display: block;
+    margin: 0;
+    background-color: black;
+}
+
+/* PNS TAB
+* Uses same element format as CNS
+*/
+
+#PNS 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff7ed; /* Makes the scene visible if the renderer isn't fully covering it */
+    height: 100%; /* Ensures the CNS tab takes full height */
+    color:#fff7ed;
+
+    
+}
+
+
+#PNS h1
+{
+    color:black;
+
+}
+
+#PNSscene 
+{
+    width: 100%;
+    height: 70%;
+    display: block;
+    margin: 0;
+    background-color: black;
+}
+

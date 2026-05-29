@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+
+    <link rel = "stylesheet" href = "style.css"> <!-- Adds external link to css file-->
+
+</head>
+<body>
+
+    <!--NAVIGATION bar-->
+    <nav>
+
+        <button class="navButton" onclick="openTab('Home',this)" id ="defaultOpen">Home</button>
+        <button class="navButton" onclick="openTab('CNS',this)">CNS</button>
+        <button class="navButton" onclick="openTab('PNS',this)">PNS</button>            
+        <button class="navButton" id = "empty">------   </button>
+        
+    </nav>
+
+ <!-- HOME TAB INTRODUCTION-->
+
+ <div id = "Home" class = "tab" >
+
+    <section>  
+    <div class = "slideshow">
+
+        <div class = "bg-txt">THE NERVOUS SYSTEM</div>
+
+        <img class = "slides" src = "neuron.jpg">
+        <img class = "slides" src = "brain.jpg">
+        <img class = "slides" src = "nervous.jpg">
+        <img class = "slides" src = "real.jpg">
+        <img class = "slides" src = "mri.jpg">
+        
+
+    </div>
+    
+    </section>
+
+    <!-- INTRO-->
+    <section>
+    <div class = "intro">
+        
+        <h1>PURPOSE</h1>
+            <p> This website showcases the Anatomy and Physiology of the human Nervous System using a interactive 3D Models</p>
+        <h1>CENTRAL NERVOUS SYSTEM</h1>
+            <p> The Central Nervous System (CNS) is one of the two main divisions of the human nervous system, the other being the Peripheral Nervous System (PNS). The CNS is responsible for integrating and processing all the sensory information received from the body and coordinating appropriate responses. Essentially, it acts as the "control center" for the body. Its main components are the the Brain and the Spinal Cord, which travesl through the vertebral column. </p>
+        <h1>PERIPHERAL NERVOUS SYSTEM</h1>
+        <p>The Peripheral Nervous System (PNS) is the division of the nervous system that connects the Central Nervous System (CNS) to the rest of the body. It consists of all the nerves outside the brain and spinal cord. The PNS serves as a communication network, relaying information between the CNS and the body’s organs, muscles, and skin.<p></p>
+    </div>
+    </section>
+
+    <footer>
+
+
+
+    </footer>
+
+    
+
+ </div>
+
+
+ <!-- CNS TAB-->
+
+ <div id = "CNS" class = "tab">
+    
+    <h1>Central Nervous System</h1>
+    <p class =  'instructions'> Left click to rotate the model. Right click to move the camera. Scroll to zoom in and out </p>
+    <div id = "CNSscene"></div>   
+   
+
+    <!-- Dropdwons-->
+   
+            <p class = 'definition'>The frontal lobe is located at the front of the brain and is associated with reasoning, motor skills, higher level cognition, and expressive language.</p>
+    
+    
+            <p class = 'definition'>The parietal lobe is located in the middle section of the brain and is associated with processing tactile sensory information such as pressure, touch, and pain.</p>
+       
+
+            <p class = 'definition'>The occipital lobe is located at the back portion of the brain and is associated with interpreting visual stimuli and information.</p>
+
+    
+            <p class = 'definition'>The temporal lobe is located on the bottom section of the brain and is associated with processing auditory information and with the encoding of memory.</p>
+   
+           
+            <p class = 'definition'>The cerebellum is located at the back of the brain and is associated with coordinating voluntary movements such as posture, balance, coordination, and speech, resulting in smooth, balanced muscular activity.</p>
+        
+
+            <p class = 'definition'>The brainstem is located in front of the cerebellum and connects the cerebrum to the spinal cord. It performs many automatic functions such as breathing, heart rate, body temperature, wake and sleep cycles, digestion, sneezing, coughing, vomiting, and swallowing.</p>
+        
+
+ </div>
+
+
+
+
+ <!-- PNS TAB-->
+
+ <div id = "PNS" class = "tab">
+
+    <h1>Peripheral Nervous System</h1>
+   
+    <p class = 'instructions'> Left click to rotate the model. Right click to move the camera. Scroll to zoom in and out </p>
+
+    <div id = 'PNSscene'></div>
+    <p class = 'definition'> Made up of nerves that branch off from the spinal cord and extend to all parts of the body</p>
+
+    
+ </div>
+
+
+ 
+
+ <script  type = "module" src="script.js"></script> <!--refers to javascript file-->
+</body>
+</html>
